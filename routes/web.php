@@ -1,7 +1,6 @@
 <?php
 
-use App\Livewire\CreatePost;
-use Illuminate\Support\Facades\Route;
+use App\Livewire\CategoryCreate;
 
 Route::get("", function () {
     return view("welcome");
